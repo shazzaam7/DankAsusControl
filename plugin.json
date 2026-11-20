@@ -1,16 +1,31 @@
 {
   "id": "dankAsusControlCenter",
   "name": "ASUS Control Center",
-  "description": "ASUS laptop controls in DMS: power profiles, GPU mode switching (reboot required), battery charge limit and one-shot charging, panel overdrive, screen auto brightness, NVIDIA/CPU power tuning, keyboard backlight and battery stats.",
+  "description": "ASUS laptop controls in DMS: power profiles, GPU mode switching (reboot required), battery charge limit and one-shot charging, panel overdrive, screen auto brightness, NVIDIA/CPU power tuning, Aura lighting and battery stats.",
   "version": "3.0.0",
   "author": "Shazzaam",
   "icon": "developer_board",
   "type": "widget",
-  "capabilities": ["power-profiles", "gpu-modes", "battery", "display", "system-controls"],
+  "capabilities": [
+    "dankbar-widget",
+    "control-center",
+    "power-profiles",
+    "gpu-modes",
+    "battery",
+    "display",
+    "system-controls"
+  ],
   "component": "./DankAsusControlCenter.qml",
   "settings": "./DankAsusControlCenterSettings.qml",
   "startupCheck": "./StartupCheck.qml",
   "requires_dms": ">=2.0.0",
-  "dependencies": ["asusctl"],
-  "permissions": ["process", "settings_read", "settings_write"]
+  "dependencies": [
+    "asusctl",
+    "busctl"
+  ],
+  "permissions": [
+    "process",
+    "settings_read",
+    "settings_write"
+  ]
 }
