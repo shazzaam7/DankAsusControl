@@ -5,6 +5,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -519,7 +520,7 @@ PluginComponent {
             Row {
                 anchors.centerIn: parent
                 spacing: 4
-                DankIcon {
+                DIcon {
                     name: root.showBatteryIcon ? root.getBatteryIcon(root.batteryStatus) : root.getModeIcon(root.activeProfile)
                     size: root.showBatteryIcon ? 18 : Theme.iconSize * 0.85
                     color: root.showBatteryIcon ? Theme.surfaceText : root.getModeColor(root.activeProfile)
@@ -581,7 +582,7 @@ PluginComponent {
                         spacing: Theme.spacingS
                         visible: !root.upowerInfo.includes("MISSING")
 
-                        DankIcon {
+                        DIcon {
                             name: "info"
                             size: 20
                             color: Theme.surfaceText
@@ -725,7 +726,7 @@ PluginComponent {
                                     anchors.centerIn: parent
                                     spacing: 4
 
-                                    DankIcon {
+                                    DIcon {
                                         name: root.getModeIcon(modelData)
                                         size: 20
                                         color: root.getModeColor(modelData)
@@ -760,7 +761,7 @@ PluginComponent {
                         spacing: Theme.spacingS
                         visible: !root.asusCtlInfo.includes("MISSING")
 
-                        DankSlider {
+                        DSlider {
                             width: parent.width - 80
                             value: root.batteryLimit
                             minimum: 20
@@ -795,7 +796,7 @@ PluginComponent {
                                 anchors.centerIn: parent
                                 spacing: Theme.spacingS
 
-                                DankIcon {
+                                DIcon {
                                     name: "bolt"
                                     size: 18
                                     color: Theme.primary
@@ -848,7 +849,7 @@ PluginComponent {
                             width: 1
                             height: 1
                         }
-                        DankIcon {
+                        DIcon {
                             name: root.panelOverdriveStash ? "toggle_on" : "toggle_off"
                             size: 24
                             color: Theme.primary
@@ -875,7 +876,7 @@ PluginComponent {
                             width: 1
                             height: 1
                         }
-                        DankIcon {
+                        DIcon {
                             name: root.screenAutoBrightnessStash ? "toggle_on" : "toggle_off"
                             size: 24
                             color: Theme.primary
@@ -931,7 +932,7 @@ PluginComponent {
                                     anchors.centerIn: parent
                                     spacing: Theme.spacingS
 
-                                    DankIcon {
+                                    DIcon {
                                         name: "memory"
                                         size: 18
                                         color: root.activeGpuMode === modelData ? Theme.base : Theme.surfaceText

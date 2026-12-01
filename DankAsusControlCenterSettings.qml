@@ -2,6 +2,7 @@ import QtQuick
 import qs.Common
 import qs.Modules.Plugins
 import qs.Widgets
+import qs.DCommon.Widgets
 
 PluginSettings {
     id: root
@@ -48,7 +49,7 @@ PluginSettings {
             Row {
                 width: parent.width
                 spacing: Theme.spacingM
-                DankIcon { name: "visibility"; size: 22; anchors.verticalCenter: parent.verticalCenter; opacity: 0.8 }
+                DIcon { name: "visibility"; size: 22; anchors.verticalCenter: parent.verticalCenter; opacity: 0.8 }
                 ToggleSetting {
                     id: showBatteryToggle
                     width: parent.width - 22 - Theme.spacingM
@@ -88,7 +89,7 @@ PluginSettings {
             Row {
                 width: parent.width
                 spacing: Theme.spacingM
-                DankIcon { name: "palette"; size: 22; anchors.verticalCenter: parent.verticalCenter; opacity: 0.8 }
+                DIcon { name: "palette"; size: 22; anchors.verticalCenter: parent.verticalCenter; opacity: 0.8 }
                 ToggleSetting {
                     id: useThemeToggle
                     width: parent.width - 22 - Theme.spacingM
@@ -102,7 +103,7 @@ PluginSettings {
             Row {
                 width: parent.width
                 spacing: Theme.spacingM
-                DankIcon { name: "rocket_launch"; size: 22; anchors.verticalCenter: parent.verticalCenter; opacity: 0.8 }
+                DIcon { name: "rocket_launch"; size: 22; anchors.verticalCenter: parent.verticalCenter; opacity: 0.8 }
                 SelectionSetting {
                     visible: useThemeToggle.value
                     width: parent.width - 22 - Theme.spacingM
@@ -125,7 +126,7 @@ PluginSettings {
             Row {
                 width: parent.width
                 spacing: Theme.spacingM
-                DankIcon { name: "balance"; size: 22; anchors.verticalCenter: parent.verticalCenter; opacity: 0.8 }
+                DIcon { name: "balance"; size: 22; anchors.verticalCenter: parent.verticalCenter; opacity: 0.8 }
                 SelectionSetting {
                     visible: useThemeToggle.value
                     width: parent.width - 22 - Theme.spacingM
@@ -148,7 +149,7 @@ PluginSettings {
             Row {
                 width: parent.width
                 spacing: Theme.spacingM
-                DankIcon { name: "bedtime"; size: 22; anchors.verticalCenter: parent.verticalCenter; opacity: 0.8 }
+                DIcon { name: "bedtime"; size: 22; anchors.verticalCenter: parent.verticalCenter; opacity: 0.8 }
                 SelectionSetting {
                     visible: useThemeToggle.value
                     width: parent.width - 22 - Theme.spacingM
@@ -171,7 +172,7 @@ PluginSettings {
             Row {
                 width: parent.width
                 spacing: Theme.spacingM
-                DankIcon { name: "memory"; size: 22; anchors.verticalCenter: parent.verticalCenter; opacity: 0.8 }
+                DIcon { name: "memory"; size: 22; anchors.verticalCenter: parent.verticalCenter; opacity: 0.8 }
                 SelectionSetting {
                     visible: useThemeToggle.value
                     width: parent.width - 22 - Theme.spacingM

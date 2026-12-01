@@ -3,6 +3,7 @@
   "name": "Dank ASUS Control Center",
   "description": "Manage Power Profiles and GPU Modes for ASUS Laptops",
   "version": "2.1.0",
+  "requires_dms": ">=2.0.0",
   "author": "Shazzaam",
   "icon": "developer_board",
   "type": "widget",
